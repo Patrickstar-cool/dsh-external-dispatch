@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "External dispatch",
+    "description": "Watches a file queue and opens a new session in a registered DSH workspace for tasks dropped by other local agents, then writes the reply back.",
+    "detail": "docs/DETAIL.md"
+  }
+}

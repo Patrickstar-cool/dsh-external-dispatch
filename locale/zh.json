@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "外部派单队列",
+    "description": "监听文件队列：本机其他 Agent 投递任务后，在已注册的项目里新开一个独立会话执行，并把末条答复回写到 outbox。",
+    "detail": "docs/DETAIL.md"
+  }
+}

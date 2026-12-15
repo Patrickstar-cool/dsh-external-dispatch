@@ -1,0 +1,47 @@
+{
+  "name": "dsh-external-dispatch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "File-queue dispatch for the running DSH desktop host: other local agents drop a task JSON, DSH opens a new session in a registered workspace and reports the reply.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "docs",
+    "test",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "engines": {
+      "dsh": ">=0.2.2-rc.1"
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Patrickstar-cool/dsh-external-dispatch.git"
+  },
+  "keywords": [
+    "dsh",
+    "plugin",
+    "dispatch",
+    "agent",
+    "file-queue",
+    "windows"
+  ]
+}
